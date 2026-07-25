@@ -135,17 +135,4 @@ docker build --build-arg SERVICE=payment-service -t event-driven-order-managemen
 docker build --build-arg SERVICE=notification-service -t event-driven-order-management/notification-service:latest .
 ```
 
-## Interview Talking Points
 
-- Event-driven microservices using Kafka topics as integration contracts.
-- Saga-style order workflow with compensating inventory release on payment failure.
-- Idempotent consumers for inventory reservation and payment processing.
-- MongoDB document modeling for orders, stock, reservations, payments, and notifications.
-- Independent deployability through separate Spring Boot services.
-- Containerized local development with Docker Compose.
-- Kubernetes readiness probes and replicated service deployments.
-- Failure paths are first-class: inventory failure and payment failure both update order state.
-
-## Resume Line
-
-Built an event-driven order management platform using Java, Spring Boot, Kafka, MongoDB, Docker, and Kubernetes, implementing asynchronous order processing, inventory reservation, payment simulation, notification handling, and Saga-style compensation for failed payments.
